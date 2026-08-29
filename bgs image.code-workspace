@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "bgs image",
+			"path": "../../Downloads/bgs image"
+		},
+		{
+			"name": "jine",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "jine"
+	}
+}
